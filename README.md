@@ -56,6 +56,10 @@ Para 2017, a campanha deve priorizar PS4 e Xbox One e os gêneros Ação e Tiro,
 - Dados de 2016 possivelmente incompletos.
 - Correlação não indica causa: marketing e franquia também influenciam as vendas.
 
+## Próximos passos
+
+Atualizar a base com o ano de 2016 completo e controlar franquia e plataforma na relação entre notas e vendas.
+
 ## Tecnologias
 
 Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn · Jupyter Notebook
@@ -64,8 +68,10 @@ Python · Pandas · NumPy · SciPy · Matplotlib · Seaborn · Jupyter Notebook
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook projeto_integrado.ipynb
+jupyter notebook analise_videogames.ipynb
 ```
+
+Execute os comandos na pasta raiz do repositório, onde também deve ficar `games.csv`.
 
 ## Autor
 
